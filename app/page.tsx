@@ -20,19 +20,9 @@ export default async function Home({ searchParams }: HomeProps) {
   return (
     <main className="min-h-screen bg-slate-50 px-4 py-8 text-slate-950 sm:px-6 lg:px-8">
       <div className="mx-auto max-w-5xl">
-        <div className="mb-8">
-          <p className="text-sm font-semibold uppercase tracking-wide text-cyan-700">
-            Frontend interview exercise
-          </p>
-          <h1 className="mt-2 text-3xl font-bold tracking-tight sm:text-4xl">
-            Content Search Dashboard
-          </h1>
-          <p className="mt-3 max-w-2xl text-base leading-7 text-slate-700">
-            This starter app contains a small article dataset and a partially
-            implemented search experience. See the README for the candidate
-            assignment.
-          </p>
-        </div>
+        <h1 className="mt-2 text-3xl font-bold tracking-tight sm:text-4xl">
+          Content Search
+        </h1>
 
         <SearchControls
           query={filters.query}

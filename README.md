@@ -44,7 +44,3 @@ npm run lint
 npm run test
 npm run build
 ```
-
-## Interviewer Notes
-
-Strong submissions usually keep filtering logic isolated, avoid duplicating derived state, handle empty filters carefully, and treat URL search params as part of the product behavior. Good candidates should be able to explain why their tests are meaningful and what accessibility gaps automated tests would not catch.
